@@ -10,16 +10,16 @@ df = pd.DataFrame({
     'city': ['Hyd', 'Chennai', 'Hyd', 'Mumbai', 'Chennai',
              'Hyd', 'Mumbai', 'Hyd', 'Chennai', 'Mumbai']
 })
-# df['result']=df['marks'].apply(
-#     lambda x : "Pass" if x >= 80 else "Fail"
-# )
-# print(df)
-# df['level_code']=df['language'].map({
-#     'Python':1,
-#     'Java':2,
-#     'C++':3
-# })
-# print(df)
+df['result']=df['marks'].apply(
+    lambda x : "Pass" if x >= 80 else "Fail"
+)
+print(df)
+df['level_code']=df['language'].map({
+    'Python':1,
+    'Java':2,
+    'C++':3
+})
+print(df)
 data = pd.DataFrame({
     'name': ['Anu', 'Ravi', 'Priya', 'Rahul', 'Sneha'],
     'marks': [90, None, 85, None, 75],
